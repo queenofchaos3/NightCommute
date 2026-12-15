@@ -1,0 +1,209 @@
+{
+  "randomForest": {
+    "accuracy": 0.763855421686747,
+    "precision": 0.750319031852651,
+    "recall": 0.7546024285154719,
+    "f1": 0.7491417382255431,
+    "falsePositiveRate": 0.11521739130434783,
+    "labels": [
+      "benign",
+      "normal",
+      "suspicious"
+    ],
+    "matrix": [
+      [
+        282,
+        92,
+        86
+      ],
+      [
+        53,
+        387,
+        20
+      ],
+      [
+        67,
+        74,
+        599
+      ]
+    ],
+    "report": {
+      "benign": {
+        "precision": 0.7014925373134329,
+        "recall": 0.6130434782608696,
+        "f1-score": 0.654292343387471,
+        "support": 460.0
+      },
+      "normal": {
+        "precision": 0.6998191681735986,
+        "recall": 0.841304347826087,
+        "f1-score": 0.7640671273445212,
+        "support": 460.0
+      },
+      "suspicious": {
+        "precision": 0.849645390070922,
+        "recall": 0.8094594594594594,
+        "f1-score": 0.8290657439446367,
+        "support": 740.0
+      },
+      "accuracy": 0.763855421686747,
+      "macro avg": {
+        "precision": 0.750319031852651,
+        "recall": 0.7546024285154719,
+        "f1-score": 0.7491417382255431,
+        "support": 1660.0
+      },
+      "weighted avg": {
+        "precision": 0.7670728754075403,
+        "recall": 0.763855421686747,
+        "f1-score": 0.7626228958167155,
+        "support": 1660.0
+      }
+    }
+  },
+  "baseline": {
+    "accuracy": 0.4867469879518072,
+    "precision": 0.6062042453891832,
+    "recall": 0.5572659616137877,
+    "f1": 0.45780907324216624,
+    "falsePositiveRate": 0.010869565217391304,
+    "labels": [
+      "benign",
+      "normal",
+      "suspicious"
+    ],
+    "matrix": [
+      [
+        283,
+        167,
+        10
+      ],
+      [
+        38,
+        422,
+        0
+      ],
+      [
+        321,
+        316,
+        103
+      ]
+    ],
+    "report": {
+      "benign": {
+        "precision": 0.440809968847352,
+        "recall": 0.6152173913043478,
+        "f1-score": 0.5136116152450091,
+        "support": 460.0
+      },
+      "normal": {
+        "precision": 0.4662983425414365,
+        "recall": 0.9173913043478261,
+        "f1-score": 0.6183150183150183,
+        "support": 460.0
+      },
+      "suspicious": {
+        "precision": 0.911504424778761,
+        "recall": 0.13918918918918918,
+        "f1-score": 0.24150058616647127,
+        "support": 740.0
+      },
+      "accuracy": 0.4867469879518072,
+      "macro avg": {
+        "precision": 0.6062042453891832,
+        "recall": 0.5572659616137877,
+        "f1-score": 0.45780907324216624,
+        "support": 1660.0
+      },
+      "weighted avg": {
+        "precision": 0.6577006611898348,
+        "recall": 0.4867469879518072,
+        "f1-score": 0.42132330433783216,
+        "support": 1660.0
+      }
+    }
+  },
+  "isolationForest": {
+    "accuracy": 0.7536144578313253,
+    "precision": 0.7471250590243725,
+    "recall": 0.8081340579710145,
+    "f1": 0.7388265389534827,
+    "falsePositiveRate": 0.06956521739130435,
+    "labels": [
+      "normal",
+      "anomaly"
+    ],
+    "matrix": [
+      [
+        428,
+        32
+      ],
+      [
+        377,
+        823
+      ]
+    ],
+    "report": {
+      "normal": {
+        "precision": 0.5316770186335403,
+        "recall": 0.9304347826086956,
+        "f1-score": 0.6766798418972332,
+        "support": 460.0
+      },
+      "anomaly": {
+        "precision": 0.9625730994152046,
+        "recall": 0.6858333333333333,
+        "f1-score": 0.8009732360097324,
+        "support": 1200.0
+      },
+      "accuracy": 0.7536144578313253,
+      "macro avg": {
+        "precision": 0.7471250590243725,
+        "recall": 0.8081340579710145,
+        "f1-score": 0.7388265389534827,
+        "support": 1660.0
+      },
+      "weighted avg": {
+        "precision": 0.8431681613672736,
+        "recall": 0.7536144578313253,
+        "f1-score": 0.7665304882436181,
+        "support": 1660.0
+      }
+    }
+  },
+  "featureImportance": {
+    "deviation": 0.16447043042160886,
+    "deviationSeconds": 0.09831524512195917,
+    "speed": 0.0683285396801873,
+    "speedChange": 0.12513917993392623,
+    "headingChange": 0.08908805715744952,
+    "stopSeconds": 0.09130330274836318,
+    "progress": 0.21426562159414425,
+    "accuracy": 0.09564469523823016,
+    "destinationDistance": 0.053444928104131345
+  },
+  "latencyMs": {
+    "randomForest": 30.943199999455828,
+    "isolationForest": 24.839699995936826
+  },
+  "dataset": {
+    "records": 6600,
+    "trips": 330,
+    "trainTrips": 247,
+    "testTrips": 83,
+    "source": "synthetic",
+    "scenarios": {
+      "normal": 600,
+      "gps_noise": 600,
+      "traffic": 600,
+      "diversion": 600,
+      "detour": 600,
+      "shortcut": 600,
+      "significant": 600,
+      "persistent": 600,
+      "u_turn": 600,
+      "prolonged_stop": 600,
+      "abrupt_speed": 600
+    }
+  }
+}

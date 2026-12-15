@@ -1,0 +1,8 @@
+node_modules/
+.env
+.venv/
+dist/
+__pycache__/
+*.log
+/Mini_Project_Synopsis.pdf
+
